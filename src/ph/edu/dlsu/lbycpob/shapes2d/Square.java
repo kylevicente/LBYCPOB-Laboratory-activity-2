@@ -16,12 +16,12 @@ public class Square {
         this.filled = filled;
     }
 
-    // Getter for side
+    // Getter
     public double getSide() {
         return side;
     }
 
-    // Setter for side with validation
+    // Setter
     public void setSide(double side) {
         if (side <= 0) {
             System.out.println("Error: Side must be positive.");
@@ -30,12 +30,12 @@ public class Square {
         this.side = side;
     }
 
-    // Getter for filled
+    // Getter
     public boolean isFilled() {
         return filled;
     }
 
-    // Setter for filled
+    // Setter
     public void setFilled(boolean filled) {
         this.filled = filled;
     }
@@ -49,27 +49,32 @@ public class Square {
     public double calculatePerimeter() {
         return 4 * side;
     }
-    // Display shape information
+
+    // Display information
     public void displayInfo() {
-        System.out.println("Square");
+
+        System.out.println("\n===== Square =====");
         System.out.println("Side: " + side);
         System.out.println("Filled: " + filled);
         System.out.println("Area: " + calculateArea());
         System.out.println("Perimeter: " + calculatePerimeter());
 
-        System.out.println("ASCII Display:");
+        System.out.println("\nASCII Display:");
 
         if (filled) {
+
             System.out.println("****");
             System.out.println("****");
             System.out.println("****");
             System.out.println("****");
+
         } else {
+
             System.out.println("****");
             System.out.println("*  *");
             System.out.println("*  *");
             System.out.println("****");
+
         }
     }
-
 }

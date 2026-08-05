@@ -1,13 +1,63 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+package ph.edu.dlsu.lbycpob;
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+import java.util.Scanner;
+
+import ph.edu.dlsu.lbycpob.shapes2d.*;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner scanner = new Scanner(System.in);
+
+        boolean running = true;
+
+        while (running) {
+
+            System.out.println("\n===== Geometry Calculator =====");
+            System.out.println("1. Square");
+            System.out.println("2. Rectangle");
+            System.out.println("3. Circle");
+            System.out.println("4. Ellipse");
+            System.out.println("5. Triangle");
+            System.out.println("6. Exit");
+
+            System.out.print("\nEnter your choice: ");
+            int choice = scanner.nextInt();
+
+            switch (choice) {
+
+                case 1:
+                    // Square
+                    break;
+
+                case 2:
+                    // Rectangle
+                    break;
+
+                case 3:
+                    // Circle
+                    break;
+
+                case 4:
+                    // Ellipse
+                    break;
+
+                case 5:
+                    // Triangle
+                    break;
+
+                case 6:
+                    running = false;
+                    System.out.println("Thank you for using the Geometry Calculator!");
+                    break;
+
+                default:
+                    System.out.println("Invalid choice.");
+            }
+
+        }
+
+        scanner.close();
     }
 }
