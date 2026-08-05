@@ -27,24 +27,94 @@ public class Main {
 
             switch (choice) {
 
+                //Square
                 case 1:
-                    // Square
+
+                    System.out.print("Enter side: ");
+                    double side = scanner.nextDouble();
+
+                    System.out.print("Filled? (true/false): ");
+                    boolean squareFilled = scanner.nextBoolean();
+
+                    Square square = new Square(side, squareFilled);
+
+                    square.displayInfo();
+
                     break;
 
+                    //Rectangle
                 case 2:
-                    // Rectangle
+
+                    System.out.print("Enter length: ");
+                    double length = scanner.nextDouble();
+
+                    System.out.print("Enter width: ");
+                    double width = scanner.nextDouble();
+
+                    System.out.print("Filled? (true/false): ");
+                    boolean rectangleFilled = scanner.nextBoolean();
+
+                    Rectangle rectangle = new Rectangle(length, width, rectangleFilled);
+
+                    rectangle.displayInfo();
+
                     break;
 
+                    //Circle
                 case 3:
-                    // Circle
+
+                    System.out.print("Enter radius: ");
+                    double radius = scanner.nextDouble();
+
+                    System.out.print("Filled? (true/false): ");
+                    boolean circleFilled = scanner.nextBoolean();
+
+                    Circle circle = new Circle(radius, circleFilled);
+
+                    circle.displayInfo();
+
                     break;
 
+                    //Ellipse
                 case 4:
-                    // Ellipse
+
+                    System.out.print("Enter semi-major axis: ");
+                    double semiMajor = scanner.nextDouble();
+
+                    System.out.print("Enter semi-minor axis: ");
+                    double semiMinor = scanner.nextDouble();
+
+                    System.out.print("Filled? (true/false): ");
+                    boolean ellipseFilled = scanner.nextBoolean();
+
+                    Ellipse ellipse = new Ellipse(semiMajor, semiMinor, ellipseFilled);
+
+                    ellipse.displayInfo();
+
                     break;
 
+                    //Triangle
                 case 5:
-                    // Triangle
+
+                    System.out.print("Enter base: ");
+                    double base = scanner.nextDouble();
+
+                    System.out.print("Enter height: ");
+                    double height = scanner.nextDouble();
+
+                    System.out.print("Enter side 1: ");
+                    double side1 = scanner.nextDouble();
+
+                    System.out.print("Enter side 2: ");
+                    double side2 = scanner.nextDouble();
+
+                    System.out.print("Filled? (true/false): ");
+                    boolean triangleFilled = scanner.nextBoolean();
+
+                    Triangle triangle = new Triangle(base, height, side1, side2, triangleFilled);
+
+                    triangle.displayInfo();
+
                     break;
 
                 case 6:
