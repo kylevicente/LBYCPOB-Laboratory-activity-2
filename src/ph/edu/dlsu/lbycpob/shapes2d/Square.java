@@ -20,7 +20,6 @@ public class Square {
     public double getSide() {
         return side;
     }
-
     // Setter
     public void setSide(double side) {
         if (side <= 0) {
