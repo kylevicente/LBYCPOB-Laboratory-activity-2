@@ -3,6 +3,7 @@ package ph.edu.dlsu.lbycpob;
 import java.util.Scanner;
 
 import ph.edu.dlsu.lbycpob.shapes2d.*;
+import ph.edu.dlsu.lbycpob.solids3d.*;
 
 public class Main {
 
@@ -15,12 +16,19 @@ public class Main {
         while (running) {
 
             System.out.println("\n===== Geometry Calculator =====");
+            System.out.println("2D Shapes");
             System.out.println("1. Square");
             System.out.println("2. Rectangle");
             System.out.println("3. Circle");
             System.out.println("4. Ellipse");
-            System.out.println("5. Triangle");
-            System.out.println("6. Exit");
+            System.out.println("5. Triangle\n");
+            System.out.print("3D Solids");
+            System.out.print("6. Cube");
+            System.out.print("7. Cuboid");
+            System.out.print("8. Sphere");
+            System.out.print("9. Cone");
+            System.out.print("10. Cylinder\n");
+            System.out.println("11. Exit");
 
             System.out.print("\nEnter your choice: ");
             int choice = scanner.nextInt();
